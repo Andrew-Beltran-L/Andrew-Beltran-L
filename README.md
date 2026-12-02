@@ -10,7 +10,7 @@
 
 *IT Professional*
 
-[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrew-beltran-089384241) [![GITHUB](https://img.shields.io/badge/GITHUB-%40Andrew-Beltran-L-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Andrew-Beltran-L) [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andrew.l.beltran97@gmail.com)
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrew-beltran-089384241)  [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andrew.l.beltran97@gmail.com)
 
 </div>
 
